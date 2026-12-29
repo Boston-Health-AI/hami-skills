@@ -1,0 +1,17 @@
+{
+  "name": "bostonhealth",
+  "owner": {
+    "name": "Boston Health AI",
+    "email": "engage@bostonhealth.ai"
+  },
+  "metadata": {
+    "description": "Boston Health AI's skills and Claude Code plugin for building on Hami."
+  },
+  "plugins": [
+    {
+      "name": "hami",
+      "source": "./",
+      "description": "Build on Hami: start with one question, set up a Hami group and website embed, integrate with the partner API, receive webhooks and embed intake and Scribe, and scope a patient intake persona with the Clinical Persona Spec interview. Includes the Hami docs MCP server."
+    }
+  ]
+}

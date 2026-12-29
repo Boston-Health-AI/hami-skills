@@ -1,0 +1,19 @@
+{
+  "name": "hami",
+  "displayName": "Hami by Boston Health AI",
+  "version": "0.4.0",
+  "description": "Build on Hami: start with one question, set up a Hami group and website embed, integrate with the partner API, receive webhooks and embed intake and Scribe, and scope a patient intake persona with the Clinical Persona Spec interview. Includes the Hami docs MCP server.",
+  "author": {
+    "name": "Boston Health AI",
+    "email": "engage@bostonhealth.ai"
+  },
+  "keywords": [
+    "healthcare",
+    "fhir",
+    "hami",
+    "intake",
+    "scribe"
+  ],
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "homepage": "https://docs.bostonhealth.ai/ai/agents-and-tools"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hami-docs": {
+      "type": "http",
+      "url": "https://docs.bostonhealth.ai/mcp"
+    }
+  }
+}

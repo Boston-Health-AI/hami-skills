@@ -1,0 +1,65 @@
+Hami Skills License
+Version 1.2, 29 December 2026
+
+Copyright (c) 2026 Boston Health AI. All rights reserved except as stated below.
+
+These terms cover the skills, sample code and other files in this repository,
+and copies of them published at docs.bostonhealth.ai (the "Skills"). "Hami"
+means the products and services of Boston Health AI, including its web app,
+APIs, webhooks, embeds and MCP servers.
+
+By installing, copying or using the Skills, yourself or through an AI agent
+acting for you, you agree to these terms for yourself and for any organization
+you act for. If you do not agree, do not install, copy or use the Skills.
+
+1. Use. You may install, copy, use and change the Skills, free of charge, to
+   evaluate, set up, connect to or build on Hami, including for commercial
+   purposes and for your clients. You may share copies with your affiliates,
+   staff, contractors and clients for the same purposes. Keep this license with
+   each copy.
+
+2. Sample code. You may use, copy and change the sample code in the Skills, and
+   include it in your own products and services that work with Hami, including
+   products you sell. Your customers may use it as part of those products. No
+   notice is needed.
+
+3. Clinical Persona Spec. You may use the clinical-persona-spec-hkn skill to
+   write, change, keep and share Clinical Persona Specs for use with Hami. A
+   spec made with that skill, or with its template or wording, may be turned
+   into a running persona only through Boston Health AI's own MCP server and
+   platforms. This does not limit how you use your own clinical content in any
+   other form.
+
+4. No competing product. You may not use the Skills to build, train or improve a
+   Competing Product. A "Competing Product" is a product or service offered to
+   others that conducts patient intake conversations with AI, writes clinical
+   notes from visits with AI, or creates personas for either, and is a
+   substitute for Hami. You are not in breach because you already offer or
+   independently develop such a product, or because you integrate Hami into it,
+   as long as you do not use the Skills to build, train or improve the part that
+   competes.
+
+5. Sharing. Except as clauses 1 and 2 allow, you may not sell, sublicense or
+   publish the Skills as a product or collection of your own. You may fork this
+   repository on GitHub, and tools and directories may list and install the
+   Skills from it.
+
+6. Your content. The clinical content you add to a spec stays yours, and you may
+   reuse it anywhere.
+
+7. No other rights. No patent license is granted, expressly, by implication, by
+   estoppel or otherwise. You may use the names Hami and Boston Health AI only
+   to say truthfully that your product works with them. Published questionnaires
+   and other third-party material belong to their owners. All other rights are
+   reserved. If you break these terms, your permission ends.
+
+8. Other terms. If you have a signed agreement with Boston Health AI, it applies
+   first wherever it conflicts with these terms. Use of Hami itself is covered by
+   its own terms. Boston Health AI may publish new versions of this license. The
+   version that came with your copy keeps applying to that copy.
+
+9. No warranty. The Skills are provided as is, without warranty of any kind. To
+   the extent the law allows, Boston Health AI is not liable for any damages
+   from their use. They do not give medical advice.
+
+For any other use, contact engage@bostonhealth.ai.
